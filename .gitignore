@@ -1,0 +1,19 @@
+node_modules
+.env
+.env.local
+.env*.local
+.next
+dist
+build
+*.log
+.DS_Store
+Thumbs.db
+
+# Helper scripts (contain secrets)
+PUSH_TO_GITHUB.bat
+UPLOAD_TO_GITHUB.ps1
+git-push.ps1
+setup-and-deploy.bat
+setup-and-deploy.ps1
+push_now.bat
+fresh_push.bat
